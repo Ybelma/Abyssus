@@ -4,13 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abyssus | Shifugames</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link href="https://fonts.googleapis.com/css2?family=VT323&family=Inter:wght@400;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
     <header id="navbar">
+
         <div class="logo">Abyssus</div>
+
         <nav>
             <ul class="nav-links">
                 <li><a href="#hero">Accueil</a></li>
@@ -19,114 +24,338 @@
                 <li><a href="#team">L'Équipe</a></li>
                 <li><a href="#downloads">Téléchargements</a></li>
                 <li><a href="#resources">Ressources</a></li>
+                <li><a href="#devlog">Devlog</a></li>
             </ul>
         </nav>
+
+        <div class="language-switch">
+            <button id="fr-btn">FR</button>
+            <button id="en-btn">EN</button>
+        </div>
+
         <div class="burger" id="burger-menu">
             <div class="line1"></div>
             <div class="line2"></div>
             <div class="line3"></div>
         </div>
+
     </header>
 
     <section id="hero">
+
         <div class="hero-content">
             <h1>Abyssus</h1>
-            <p>Plongez dans les ténèbres. Un platformer 2D immersif par Shifugames.</p>
-            <a href="#downloads" class="btn-primary">Télécharger le jeu</a>
+
+            <p>
+                Plongez dans les ténèbres.
+                Un platformer 2D immersif par Shifugames.
+            </p>
+
+            <a href="#downloads" class="btn-primary">
+                Télécharger le jeu
+            </a>
         </div>
+
     </section>
 
     <section id="game" class="container">
+
         <h2 class="section-title">L'Expérience Abyssus</h2>
+
         <div class="split-layout">
+
             <div class="text-content">
-                <p>Inspiré par la précision de <em>Celeste</em> et l'ambiance de <em>Hollow Knight</em>, <strong>Abyssus</strong> vous plonge dans un environnement souterrain hostile. Incarnez Joseph, parti sur les traces de son père disparu, un spéléologue de renom.</p>
+
+                <p>
+                    Inspiré par la précision de <em>Celeste</em> et
+                    l'ambiance de <em>Hollow Knight</em>,
+                    <strong>Abyssus</strong> vous plonge
+                    dans un environnement souterrain hostile.
+                </p>
+
                 <ul>
-                    <li><strong>Physique Exigeante :</strong> Maîtrisez un système d'inertie complexe et un grappin basé sur des mouvements de balancier pour progresser.</li>
-                    <li><strong>Tension et Obscurité :</strong> La gestion de l'éclairage via votre lampe torche est vitale face aux ténèbres.</li>
-                    <li><strong>Duo d'Exploration :</strong> Un mode multijoueur local coopératif centré sur l'entraide et la résolution d'énigmes physiques.</li>
+                    <li>
+                        <strong>Physique Exigeante :</strong>
+                        Maîtrisez un système d'inertie complexe.
+                    </li>
+
+                    <li>
+                        <strong>Tension et Obscurité :</strong>
+                        Votre lampe torche est vitale.
+                    </li>
+
+                    <li>
+                        <strong>Duo d'Exploration :</strong>
+                        Coopération et énigmes physiques.
+                    </li>
                 </ul>
+
             </div>
+
             <div class="image-content">
-                <img src="https://via.placeholder.com/600x400/0b0c10/66fcf1?text=Abyssus+-+Dans+les+profondeurs" alt="Aperçu du gameplay">
+
+                <img
+                    src="https://via.placeholder.com/600x400/0b0c10/66fcf1?text=Abyssus"
+                    alt="Gameplay">
+
             </div>
+
         </div>
+
     </section>
 
     <section id="project" class="container bg-dark">
+
         <h2 class="section-title">Gestion du Projet</h2>
+
         <div class="grid-3">
+
             <div class="card">
                 <h3>Historique</h3>
-                <p>Initialement pensé comme un jeu de duel complexe basé sur le Shifumi, le projet a totalement pivoté vers un platformer 2D pour favoriser la narration et la rejouabilité. Le développement est découpé en trois jalons (S1, S2, S3).</p>
+
+                <p>
+                    Initialement pensé comme un jeu de duel basé
+                    sur le Shifumi, le projet a évolué vers
+                    un platformer 2D narratif.
+                </p>
             </div>
+
             <div class="card">
                 <h3>Risques Identifiés</h3>
-                <p>Les défis majeurs comprenaient la dette technique cumulative liée au développement continu et la forte complexité mathématique des calculs vectoriels nécessaires pour le grappin.</p>
+
+                <p>
+                    Complexité mathématique du grappin
+                    et dette technique.
+                </p>
             </div>
+
             <div class="card">
-                <h3>Solutions Appliquées</h3>
-                <p>Mise en place d'une refactorisation systématique du code sous la houlette du Lead Developer, et isolation des briques technologiques du grappin dès le jalon S1 pour valider leur stabilité.</p>
+                <h3>Solutions</h3>
+
+                <p>
+                    Refactorisation continue et isolation
+                    des mécaniques.
+                </p>
             </div>
+
         </div>
+
     </section>
 
     <section id="team" class="container">
+
         <h2 class="section-title">L'Équipe Shifugames</h2>
+
         <div class="grid-team">
+
             <div class="team-member">
+
                 <h3>Noah Ozenne</h3>
-                <p class="role">Documentation & Architecture</p>
-    
+
+                <p class="role">
+                    Documentation & Architecture
+                </p>
+
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
             </div>
+
             <div class="team-member">
+
                 <h3>Mathis Nguyen</h3>
-                <p class="role">Lead Developer (Pygame)</p>
+
+                <p class="role">
+                    Lead Developer (Pygame)
+                </p>
+
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
             </div>
+
             <div class="team-member">
+
                 <h3>Youssef Belmahfoud</h3>
-                <p class="role">Level & Game Design</p>
-                
+
+                <p class="role">
+                    Level & Game Design
+                </p>
+
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
             </div>
+
             <div class="team-member">
+
                 <h3>Ezekiel Makosso</h3>
-                <p class="role">Communication & Web</p>
-                
+
+                <p class="role">
+                    Communication & Web
+                </p>
+
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
             </div>
+
         </div>
+
     </section>
 
     <section id="downloads" class="container bg-dark">
+
         <h2 class="section-title">Téléchargements</h2>
-        <p class="center-text">Récupérez les éléments de notre soutenance finale ci-dessous.</p>
+
+        <p class="center-text">
+            Récupérez les éléments de notre soutenance finale.
+        </p>
+
         <div class="grid-3">
+
             <a href="CdCF.pdf" class="btn-download">
+
                 <span class="icon">📄</span>
-                Cahier des Charges (PDF)
+
+                Cahier des Charges
+
             </a>
+
             <a href="#" class="btn-download active">
+
                 <span class="icon">🎮</span>
-                Abyssus (Exécutable)
+
+                Abyssus Exécutable
+
             </a>
+
         </div>
+
     </section>
 
     <section id="resources" class="container">
-        <h2 class="section-title">Ressources & Technologies</h2>
+
+        <h2 class="section-title">
+            Ressources & Technologies
+        </h2>
+
         <div class="resources-list">
+
             <ul>
-                <li><strong>Moteur / Langage :</strong> Développé entièrement en Python avec la bibliothèque Pygame.</li>
-                <li><strong>Algorithmique :</strong> Gestion des collisions en AABB et Intelligence Artificielle par Machine à États Finis (FSM).</li>
-                <li><strong>Développement Web :</strong> Architecture en HTML, CSS et JavaScript, hébergée sur GitHub Pages pour l'intégration continue.</li>
-                <li><strong>Outils de gestion :</strong> Versioning via Git/GitHub et pilotage collaboratif sur Notion.</li>
+
+                <li><strong>Python + Pygame</strong></li>
+                <li><strong>Collisions AABB</strong></li>
+                <li><strong>HTML / CSS / JavaScript</strong></li>
+                <li><strong>GitHub & Notion</strong></li>
+
             </ul>
+
         </div>
+
+    </section>
+
+    <section id="devlog" class="container bg-dark">
+
+        <h2 class="section-title">Devlog</h2>
+
+        <div class="card">
+
+            <h3>May 16, 2026</h3>
+
+            <ul>
+                <li>Level 4 and Level 5 V1 — Noah Ozenne</li>
+                <li>New level design, Player new dimensions and comments for dash mechanics — Noah Ozenne</li>
+                <li>Added jump buffering, coyote time and variable jump height — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 15, 2026</h3>
+
+            <ul>
+                <li>Fix spikes hitboxes for it to be tinier + add player hitbox — Noah Ozenne</li>
+                <li>Feat: add level 3 and spike entities with refactored death mechanics — Noah Ozenne</li>
+                <li>Dash Bug Fixing — Noah Ozenne</li>
+                <li>Merge remote-tracking branch 'origin/master' into bug-fixing — Noah Ozenne</li>
+                <li>Dash Mechanics — Noah Ozenne</li>
+                <li>Translated a few messages from french to english — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 14, 2026</h3>
+
+            <ul>
+                <li>Level transition — Noah Ozenne</li>
+                <li>Physique de base, collisions AABB et premier niveau — Noah Ozenne</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 13, 2026</h3>
+
+            <ul>
+                <li>Boucle de Jeu Principale — Noah Ozenne</li>
+                <li>Added a missing __init__.py file in abyssus/src/physics — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 10, 2026</h3>
+
+            <ul>
+                <li>Added the constants in settings and modified the player class — Mathis Nguyen Mory</li>
+                <li>Architecture done, now pushing to main — Mathis Nguyen Mory</li>
+                <li>Optimized the architecture of the repo and started main.py — Mathis Nguyen Mory</li>
+                <li>Initial architecture and creation of main directories and important files — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 2, 2026</h3>
+
+            <ul>
+                <li>Added a gitignore file — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>May 1, 2026</h3>
+
+            <ul>
+                <li>First commit — Mathis Nguyen Mory</li>
+            </ul>
+
+        </div>
+
     </section>
 
     <footer>
-        <p>&copy; 2026 Abyssus - Projet de Shifugames</p>
+        <p>&copy; 2026 Abyssus - Projet Informatique de Shifugames</p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
