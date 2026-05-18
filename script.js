@@ -1,38 +1,57 @@
-// éléments pour le menu mobile
 const burger = document.getElementById('burger-menu');
 const nav = document.querySelector('.nav-links');
 const navLinks = document.querySelectorAll('.nav-links li');
 
-// menu burger
-const navSlide = () => {
-    burger.addEventListener('click', () => {
-        // afficher/masquer le menu
-        nav.classList.toggle('nav-links-active');
+const navbar = document.getElementById('navbar');
 
-        // animation des lignes du burger
-        burger.classList.toggle('toggle');
-    });
-};
+burger.addEventListener('click', () => {
+    nav.classList.toggle('nav-links-active');
+});
 
-// fermer le menu mobile quand on clique sur un lien
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
-        if (nav.classList.contains('nav-links-active')) {
-            nav.classList.remove('nav-links-active');
-            burger.classList.remove('toggle');
-        }
+        nav.classList.remove('nav-links-active');
     });
 });
 
-// changer de style de la barre de nav
-const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        navbar.style.boxShadow = "0 2px 10px rgba(102, 252, 241, 0.2)";
-    } else {
-        navbar.style.boxShadow = "none";
-    }
+    navbar.style.boxShadow =
+        window.scrollY > 50
+            ? "0 2px 10px rgba(102, 252, 241, 0.2)"
+            : "none";
 });
 
-// Initialiser
-navSlide();
+/* ---------------- LANGUES ---------------- */
+
+const frBtn = document.getElementById('fr-btn');
+const enBtn = document.getElementById('en-btn');
+
+const texts = {
+    fr: {
+        hero: "Plongez dans les ténèbres. Un platformer 2D immersif par Shifugames.",
+        btn: "Télécharger le jeu",
+        nav: ["Accueil","Le Jeu","Le Projet","L'Équipe","Téléchargements","Ressources","Devlog"]
+    },
+    en: {
+        hero: "Dive into the darkness. An immersive 2D platformer by Shifugames.",
+        btn: "Download the game",
+        nav: ["Home","Game","Project","Team","Downloads","Resources","Devlog"]
+    }
+};
+
+function setLang(lang) {
+    document.documentElement.lang = lang;
+
+    document.querySelector('.hero-content p').textContent = texts[lang].hero;
+    document.querySelector('.btn-primary').textContent = texts[lang].btn;
+
+    const links = document.querySelectorAll('.nav-links a');
+    links.forEach((el, i) => {
+        el.textContent = texts[lang].nav[i];
+    });
+}
+
+frBtn.addEventListener('click', () => setLang('fr'));
+enBtn.addEventListener('click', () => setLang('en'));
+
+setLang('fr');
